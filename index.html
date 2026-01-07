@@ -1,221 +1,110 @@
-<!DOCTYPE html>
-<html lang="id">
+<!DOCTYPE html><html lang="id">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>ARVION | Top Up Game</title>
-
+<title>ARVION | Codashop Mode</title>
 <style>
-body{
-  margin:0;
-  font-family:Arial,Helvetica,sans-serif;
-  background:#0b1220;
-  color:#e5e7eb
-}
-header{
-  background:#020617;
-  padding:15px 20px;
-  display:flex;
-  justify-content:space-between;
-  align-items:center
-}
-header h1{
-  margin:0;
-  color:#60a5fa;
-  font-size:22px
-}
-header span{
-  font-size:13px;
-  color:#9ca3af
-}
-
-.hero{
-  padding:35px 20px;
-  text-align:center;
-  background:linear-gradient(135deg,#1e3a8a,#2563eb)
-}
-.hero h2{margin:0;font-size:26px}
-.hero p{margin-top:10px;color:#dbeafe}
-
+body{margin:0;font-family:Poppins,Arial;background:#0b1220;color:#e5e7eb}
+header{background:#020617;padding:15px 20px;display:flex;justify-content:space-between;align-items:center}
+header h1{margin:0;color:#60a5fa}
+nav a{margin-left:15px;color:#e5e7eb;text-decoration:none;font-size:14px}
+nav a:hover{color:#60a5fa}
+.hero{padding:35px 20px;text-align:center;background:linear-gradient(135deg,#1e3a8a,#2563eb)}
+.hero h2{margin:0;font-size:28px}
+.hero p{color:#dbeafe}
 .container{padding:25px 20px}
-
-.section-title{
-  font-size:20px;
-  margin-bottom:15px;
-  color:#60a5fa
-}
-
-.games{
-  display:grid;
-  grid-template-columns:repeat(auto-fill,minmax(120px,1fr));
-  gap:15px
-}
-.game-card{
-  background:#111827;
-  border-radius:14px;
-  padding:15px;
-  text-align:center;
-  cursor:pointer;
-  transition:.2s;
-  text-decoration:none;
-  color:#e5e7eb
-}
-.game-card:hover{
-  transform:translateY(-5px);
-  box-shadow:0 10px 25px rgba(0,0,0,.4)
-}
-.game-card img{
-  width:60px;
-  height:60px;
-  margin-bottom:10px
-}
-
-.form-box{
-  background:#111827;
-  border-radius:16px;
-  padding:20px;
-  margin-top:30px
-}
-.form-box input,.form-box select{
-  width:100%;
-  padding:12px;
-  margin:10px 0;
-  border:none;
-  border-radius:10px
-}
-
-.nominal{
-  display:grid;
-  grid-template-columns:repeat(2,1fr);
-  gap:10px
-}
-.nominal div{
-  background:#020617;
-  padding:12px;
-  border-radius:10px;
-  text-align:center
-}
-
-.btn{
-  display:block;
-  margin-top:15px;
-  padding:14px;
-  background:#2563eb;
-  color:white;
-  text-align:center;
-  border-radius:12px;
-  text-decoration:none;
-  font-weight:bold
-}
-
-.leaderboard,.pay{
-  margin-top:40px
-}
-.grid{
-  display:grid;
-  grid-template-columns:repeat(2,1fr);
-  gap:12px
-}
-.card{
-  background:#020617;
-  padding:15px;
-  border-radius:12px;
-  text-align:center
-}
-
-footer{
-  margin-top:40px;
-  background:#020617;
-  padding:25px;
-  text-align:center;
-  font-size:13px;
-  color:#9ca3af
-}
-footer a{color:#60a5fa;text-decoration:none}
+.tabs{display:flex;gap:10px;margin-bottom:20px;flex-wrap:wrap}
+.tab{padding:10px 15px;border-radius:20px;background:#111827;cursor:pointer;font-size:14px}
+.tab.active{background:#2563eb}
+.search{margin-bottom:20px}
+.search input{width:100%;padding:12px;border-radius:12px;border:none;outline:none;background:#111827;color:#fff}
+.products{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:15px}
+.product{background:#111827;border-radius:14px;padding:15px}
+.product h4{margin:0 0 8px 0}
+.price{font-size:13px;color:#9ca3af}
+.promo{color:#22c55e;font-weight:bold}
+.btn{margin-top:10px;display:block;text-align:center;padding:10px;border-radius:10px;background:#2563eb;color:#fff;text-decoration:none;font-size:14px}
+.leaderboard,.payment{margin-top:40px}
+.card-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:15px}
+.card{background:#111827;padding:15px;border-radius:14px;text-align:center;font-size:14px}
+.note{margin-top:20px;font-size:12px;color:#94a3b8;text-align:center}
 </style>
 </head>
-
-<body>
-
-<header>
-  <h1>ARVION</h1>
-  <span>Top Up Game & Digital Store</span>
-</header>
-
-<section class="hero">
-  <h2>Top Up Game Resmi & Cepat</h2>
-  <p>Pilih game • Isi ID • Bayar • Diamond Masuk</p>
-</section>
-
-<div class="container">
-
-  <div class="section-title">🎮 Pilih Game</div>
-  <div class="games">
-    <a class="game-card" href="#form">
-      <img src="https://upload.wikimedia.org/wikipedia/en/9/9a/Mobile_Legends_Bang_Bang_logo.png">
-      Mobile Legends
-    </a>
-    <a class="game-card" href="#form">
-      <img src="https://upload.wikimedia.org/wikipedia/en/4/4f/Free_Fire_logo.png">
-      Free Fire
-    </a>
-    <a class="game-card" href="#form">
-      <img src="https://upload.wikimedia.org/wikipedia/commons/7/7e/PUBG_Mobile_Logo.svg">
-      PUBG Mobile
-    </a>
-    <a class="game-card" href="#form">
-      <img src="https://upload.wikimedia.org/wikipedia/en/0/0d/Genshin_Impact_logo.svg">
-      Genshin Impact
-    </a>
-  </div>
-
-  <div id="form" class="form-box">
-    <div class="section-title">🧾 Form Top Up</div>
-
-    <input type="text" placeholder="User ID">
-    <input type="text" placeholder="Server (jika ada)">
-
-    <select>
-      <option>Pilih Nominal</option>
-      <option>86 Diamond</option>
-      <option>172 Diamond</option>
-      <option>257 Diamond</option>
-      <option>514 Diamond</option>
-    </select>
-
-    <a class="btn" href="https://wa.me/6281230737919">
-      Order via WhatsApp
-    </a>
-  </div>
-
-  <div class="leaderboard">
-    <div class="section-title">🏆 Leaderboard</div>
-    <div class="grid">
-      <div class="card">🥇 Deron<br>12x Order</div>
-      <div class="card">🥈 Bima<br>9x Order</div>
-      <div class="card">🥉 Ghevan<br>7x Order</div>
-      <div class="card">⭐ Fayrus<br>5x Order</div>
-    </div>
-  </div>
-
-  <div class="pay">
-    <div class="section-title">💰 Metode Pembayaran</div>
-    <div class="grid">
-      <div class="card">Dana</div>
-      <div class="card">OVO</div>
-      <div class="card">GoPay</div>
-      <div class="card">QRIS</div>
-    </div>
-  </div>
-
+<body><header>
+<h1>ARVION</h1>
+<nav><a href="#">Home</a><a href="#">Top Up</a><a href="#">Kontak</a></nav>
+</header><section class="hero">
+<h2>Top Up Game & Digital Voucher</h2>
+<p>Cepat • Aman • Terpercaya</p>
+</section><div class="container">
+<div class="tabs">
+<div class="tab active" data-game="ml">Mobile Legends</div>
+<div class="tab" data-game="ff">Free Fire</div>
+<div class="tab" data-game="netflix">Netflix</div>
+</div><div class="search"><input type="text" id="search" placeholder="Cari nominal top up..."></div><div class="products" id="products"></div><div class="leaderboard">
+<h3>🏆 Top Customer</h3>
+<div class="card-grid">
+<div class="card">🥇 Deron<br>12 Order</div>
+<div class="card">🥈 Bima<br>9 Order</div>
+<div class="card">🥉 Ghevan<br>7 Order</div>
 </div>
+</div><div class="payment">
+<h3>💳 Metode Pembayaran</h3>
+<div class="card-grid">
+<div class="card">Dana</div>
+<div class="card">OVO</div>
+<div class="card">GoPay</div>
+<div class="card">QRIS</div>
+</div>
+</div><div class="note">⚠️ Harga dapat berubah sewaktu-waktu. Silakan hubungi admin jika ada kendala.</div>
+</div><footer>
+<p>📱 WhatsApp: 0812-3073-7919</p>
+<p>© 2026 ARVION STORE</p>
+</footer><script>
+const data={
+ml:[
+{nominal:'5 Diamonds',price:'Rp 4.204',promo:'Rp 1.748'},{nominal:'17 + 2 Diamonds',price:'Rp 9.604',promo:'Rp 6.410'},{nominal:'Weekly Diamond Pass',price:'Rp 32.110'}
+],
+ff:[
+{nominal:'5 Diamonds',price:'Rp 1.150',promo:'Rp 1.000'},{nominal:'12 Diamonds',price:'Rp 2.300',promo:'Rp 2.000'},{nominal:'355 Diamonds',price:'Rp 57.500',promo:'Rp 50.000'}
+],
+netflix:[
+{nominal:'Netflix 1 Bulan',price:'Rp 45.000'}
+]
+};
 
-<footer>
-  <p>Kendala? Hubungi kami</p>
-  <p>📧 <a href="mailto:lilarvion@gmail.com">lilarvion@gmail.com</a></p>
-  <p>📱 WhatsApp: +62-812-3073-7919</p>
-  <p>© 2026 ARVION</p>
-</footer>
+const productsEl=document.getElementById('products');
+const tabs=document.querySelectorAll('.tab');
+function render(game){
+productsEl.innerHTML='';
+data[game].forEach(item=>{
+const div=document.createElement('div');
+div.className='product';
+div.innerHTML=`<h4>${item.nominal}</h4><div class='price'>${item.price}</div>${item.promo?`<div class='promo'>${item.promo}</div>`:''}<a class='btn' href='https://wa.me/6281230737919?text=Halo+Admin,+saya+mau+top+up+${encodeURIComponent(item.nominal)}'>Order</a>`;
+productsEl.appendChild(div);
+});
+}
+render('ml');
+tabs.forEach(tab=>{
+tab.addEventListener('click',()=>{
+tabs.forEach(t=>t.classList.remove('active'));
+tab.classList.add('active');
+render(tab.dataset.game);
+});
+});
 
-</body>
+// Search filter
+const searchInput=document.getElementById('search');
+searchInput.addEventListener('input',()=>{
+const term=searchInput.value.toLowerCase();
+const currentTab=document.querySelector('.tab.active').dataset.game;
+productsEl.innerHTML='';
+data[currentTab].filter(item=>item.nominal.toLowerCase().includes(term)).forEach(item=>{
+const div=document.createElement('div');
+div.className='product';
+div.innerHTML=`<h4>${item.nominal}</h4><div class='price'>${item.price}</div>${item.promo?`<div class='promo'>${item.promo}</div>`:''}<a class='btn' href='https://wa.me/6281230737919?text=Halo+Admin,+saya+mau+top+up+${encodeURIComponent(item.nominal)}'>Order</a>`;
+productsEl.appendChild(div);
+});
+});
+</script></body>
 </html>
