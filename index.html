@@ -1,62 +1,221 @@
-<!DOCTYPE html><html lang="id">
+<!DOCTYPE html>
+<html lang="id">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>ARVION | Digital Game & Product Company</title>
-  <style>
-    body {margin:0;font-family:Arial, Helvetica, sans-serif;background:#0f172a;color:#e5e7eb;}
-    header {background:linear-gradient(135deg,#1e3a8a,#2563eb);padding:40px;text-align:center;}
-    header h1 {margin:0;font-size:42px;letter-spacing:2px;}
-    header p {max-width:600px;margin:15px auto 25px;}
-    .btn {padding:12px 20px;border-radius:8px;text-decoration:none;margin:5px;display:inline-block;}
-    .btn.primary {background:#e5e7eb;color:#1e3a8a;font-weight:bold;}
-    .btn.secondary {border:1px solid #e5e7eb;color:#e5e7eb;}section {padding:50px 8%;}
-.grid {display:grid;gap:20px;}
-.grid-4 {grid-template-columns:repeat(auto-fit,minmax(200px,1fr));}
-.grid-3 {grid-template-columns:repeat(auto-fit,minmax(250px,1fr));}
-.card {background:#1f2937;padding:25px;border-radius:16px;box-shadow:0 10px 25px rgba(0,0,0,.3);}
-.card h3 {margin-top:0;color:#60a5fa;}
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ARVION | Top Up Game</title>
 
-.leaderboard table {width:100%;border-collapse:collapse;}
-.leaderboard th,.leaderboard td {padding:12px;border-bottom:1px solid #374151;text-align:left;}
-.leaderboard th {color:#60a5fa;}
+<style>
+body{
+  margin:0;
+  font-family:Arial,Helvetica,sans-serif;
+  background:#0b1220;
+  color:#e5e7eb
+}
+header{
+  background:#020617;
+  padding:15px 20px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center
+}
+header h1{
+  margin:0;
+  color:#60a5fa;
+  font-size:22px
+}
+header span{
+  font-size:13px;
+  color:#9ca3af
+}
 
-footer {background:#020617;padding:30px;text-align:center;font-size:14px;}
-footer a {color:#60a5fa;text-decoration:none;}
+.hero{
+  padding:35px 20px;
+  text-align:center;
+  background:linear-gradient(135deg,#1e3a8a,#2563eb)
+}
+.hero h2{margin:0;font-size:26px}
+.hero p{margin-top:10px;color:#dbeafe}
 
-  </style>
+.container{padding:25px 20px}
+
+.section-title{
+  font-size:20px;
+  margin-bottom:15px;
+  color:#60a5fa
+}
+
+.games{
+  display:grid;
+  grid-template-columns:repeat(auto-fill,minmax(120px,1fr));
+  gap:15px
+}
+.game-card{
+  background:#111827;
+  border-radius:14px;
+  padding:15px;
+  text-align:center;
+  cursor:pointer;
+  transition:.2s;
+  text-decoration:none;
+  color:#e5e7eb
+}
+.game-card:hover{
+  transform:translateY(-5px);
+  box-shadow:0 10px 25px rgba(0,0,0,.4)
+}
+.game-card img{
+  width:60px;
+  height:60px;
+  margin-bottom:10px
+}
+
+.form-box{
+  background:#111827;
+  border-radius:16px;
+  padding:20px;
+  margin-top:30px
+}
+.form-box input,.form-box select{
+  width:100%;
+  padding:12px;
+  margin:10px 0;
+  border:none;
+  border-radius:10px
+}
+
+.nominal{
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:10px
+}
+.nominal div{
+  background:#020617;
+  padding:12px;
+  border-radius:10px;
+  text-align:center
+}
+
+.btn{
+  display:block;
+  margin-top:15px;
+  padding:14px;
+  background:#2563eb;
+  color:white;
+  text-align:center;
+  border-radius:12px;
+  text-decoration:none;
+  font-weight:bold
+}
+
+.leaderboard,.pay{
+  margin-top:40px
+}
+.grid{
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:12px
+}
+.card{
+  background:#020617;
+  padding:15px;
+  border-radius:12px;
+  text-align:center
+}
+
+footer{
+  margin-top:40px;
+  background:#020617;
+  padding:25px;
+  text-align:center;
+  font-size:13px;
+  color:#9ca3af
+}
+footer a{color:#60a5fa;text-decoration:none}
+</style>
 </head>
-<body><header>
+
+<body>
+
+<header>
   <h1>ARVION</h1>
-  <p>Digital Game & Product Company<br/>Top Up Game • Akun Game • Digital Product • APK Premium</p>
-  <a href="#layanan" class="btn primary">Order Sekarang</a>
-  <a href="#leaderboard" class="btn secondary">Leaderboard</a>
-</header><section id="layanan">
-  <h2>Layanan Kami</h2>
-  <div class="grid grid-4">
-    <div class="card"><h3>Top Up Game</h3><p>Cepat, aman, dan terpercaya.</p></div>
-    <div class="card"><h3>Jual Beli Akun Game</h3><p>Legal & dijamin aman.</p></div>
-    <div class="card"><h3>Digital Product</h3><p>Produk digital original.</p></div>
-    <div class="card"><h3>APK Premium</h3><p>Akses penuh & update.</p></div>
+  <span>Top Up Game & Digital Store</span>
+</header>
+
+<section class="hero">
+  <h2>Top Up Game Resmi & Cepat</h2>
+  <p>Pilih game • Isi ID • Bayar • Diamond Masuk</p>
+</section>
+
+<div class="container">
+
+  <div class="section-title">🎮 Pilih Game</div>
+  <div class="games">
+    <a class="game-card" href="#form">
+      <img src="https://upload.wikimedia.org/wikipedia/en/9/9a/Mobile_Legends_Bang_Bang_logo.png">
+      Mobile Legends
+    </a>
+    <a class="game-card" href="#form">
+      <img src="https://upload.wikimedia.org/wikipedia/en/4/4f/Free_Fire_logo.png">
+      Free Fire
+    </a>
+    <a class="game-card" href="#form">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/7/7e/PUBG_Mobile_Logo.svg">
+      PUBG Mobile
+    </a>
+    <a class="game-card" href="#form">
+      <img src="https://upload.wikimedia.org/wikipedia/en/0/0d/Genshin_Impact_logo.svg">
+      Genshin Impact
+    </a>
   </div>
-</section><section>
-  <h2>Kenapa ARVION?</h2>
-  <div class="grid grid-3">
-    <div class="card"><h3>Fast Response</h3><p>Admin aktif & siap membantu.</p></div>
-    <div class="card"><h3>Trusted System</h3><p>Keamanan pelanggan prioritas.</p></div>
-    <div class="card"><h3>Community Growth</h3><p>Dipercaya banyak customer.</p></div>
+
+  <div id="form" class="form-box">
+    <div class="section-title">🧾 Form Top Up</div>
+
+    <input type="text" placeholder="User ID">
+    <input type="text" placeholder="Server (jika ada)">
+
+    <select>
+      <option>Pilih Nominal</option>
+      <option>86 Diamond</option>
+      <option>172 Diamond</option>
+      <option>257 Diamond</option>
+      <option>514 Diamond</option>
+    </select>
+
+    <a class="btn" href="https://wa.me/6281230737919">
+      Order via WhatsApp
+    </a>
   </div>
-</section><section id="leaderboard" class="leaderboard">
-  <h2>🏆 Leaderboard Pelanggan</h2>
-  <table>
-    <tr><th>Rank</th><th>Nama</th><th>Total Transaksi</th></tr>
-    <tr><td>🥇 1</td><td>PlayerX</td><td>Rp 3.500.000</td></tr>
-    <tr><td>🥈 2</td><td>GamerPro</td><td>Rp 2.100.000</td></tr>
-    <tr><td>🥉 3</td><td>TopBuyer</td><td>Rp 1.450.000</td></tr>
-  </table>
-</section><footer>
-  <p>ARVION © 2026</p>
-  <p>📧 Kendala? Hubungi: <a href="mailto:lilarvion@gmail.com">lilarvion@gmail.com</a></p>
+
+  <div class="leaderboard">
+    <div class="section-title">🏆 Leaderboard</div>
+    <div class="grid">
+      <div class="card">🥇 Deron<br>12x Order</div>
+      <div class="card">🥈 Bima<br>9x Order</div>
+      <div class="card">🥉 Ghevan<br>7x Order</div>
+      <div class="card">⭐ Fayrus<br>5x Order</div>
+    </div>
+  </div>
+
+  <div class="pay">
+    <div class="section-title">💰 Metode Pembayaran</div>
+    <div class="grid">
+      <div class="card">Dana</div>
+      <div class="card">OVO</div>
+      <div class="card">GoPay</div>
+      <div class="card">QRIS</div>
+    </div>
+  </div>
+
+</div>
+
+<footer>
+  <p>Kendala? Hubungi kami</p>
+  <p>📧 <a href="mailto:lilarvion@gmail.com">lilarvion@gmail.com</a></p>
   <p>📱 WhatsApp: +62-812-3073-7919</p>
-</footer></body>
+  <p>© 2026 ARVION</p>
+</footer>
+
+</body>
 </html>
